@@ -7,6 +7,7 @@ A data pipeline that will extract, transform and load, raw data from large input
 The data pipeline will interact with our own backend REST API service. The backend REST API API will be a golang microservice that'll store our data in a relational database. This service will be useful when we need to generate dashboards and reports for analysis.
 
 ![An example of the reports and visualizations that it will generate](https://user-images.githubusercontent.com/20761091/192424923-5304a7fa-6b83-4a7a-a5d8-c3c9da99458f.png)
+
 *An example of the reports and visualizations that it will generate*
 
 We'll implement useful architectural patterns and utilize open source tools for building common data processing and analysis solutions.
@@ -16,6 +17,7 @@ All implementations will come with working docker-compose configurations, code a
 #### What are the different solutions we will build?
 
 ![A simple diagram of the architecture](https://user-images.githubusercontent.com/20761091/192424849-ad33da62-723d-408d-b711-7ac5f1822ad1.png)
+
 *A simple diagram of the architecture*
 
 We'll create three different implementations for our data pipeline that will handle data processing and interacting with our golang backend service.
